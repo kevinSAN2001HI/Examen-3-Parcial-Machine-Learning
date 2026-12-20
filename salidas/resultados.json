@@ -1,0 +1,371 @@
+{
+  "metodo_elegido": 2,
+  "nombre_metodo": "Metodo 2: Correccion de iluminacion + Umbral adaptativo inverso",
+  "params": {
+    "blur": [
+      5,
+      5
+    ],
+    "morf": [
+      5,
+      5
+    ],
+    "fondo": 101,
+    "escala": 180,
+    "ventana": 101,
+    "C": 15,
+    "canny": [
+      40,
+      100
+    ]
+  },
+  "mayor_A": {
+    "ID": 41,
+    "x": 552.91,
+    "y": 722.07,
+    "area_px_mascara": 2714,
+    "area_contorno": 2612.5,
+    "perimetro": 231.23758828639984,
+    "circularidad": 0.6139730390679655,
+    "solidez": 0.9033540802213001,
+    "razon_ejes": 1.925414495761806,
+    "area_bbox": 4094,
+    "area_convexa": 2892.0,
+    "excentricidad": 0.8545502713156712,
+    "diam_equivalente": 57.67441643068972,
+    "extension": 0.6381289692232536,
+    "feret_max": 88.05112151472007,
+    "eje_mayor": 82.3218994140625,
+    "eje_menor": 42.75541687011719,
+    "orientacion_deg": 90.5284925699234,
+    "compacidad": 1.628736013421759,
+    "alargado": true
+  },
+  "mayor_B": {
+    "ID": 34,
+    "x": 86.47,
+    "y": 598.6,
+    "area_px_mascara": 2822,
+    "area_contorno": 2718.5,
+    "perimetro": 241.0365778207779,
+    "circularidad": 0.5879945435681524,
+    "solidez": 0.8789201422567087,
+    "razon_ejes": 1.9435533216105225,
+    "area_bbox": 5100,
+    "area_convexa": 3093.0,
+    "excentricidad": 0.8574774692941364,
+    "diam_equivalente": 58.83282844095242,
+    "extension": 0.5330392156862745,
+    "feret_max": 91.43850392476902,
+    "eje_mayor": 86.02978515625,
+    "eje_menor": 44.26417541503906,
+    "orientacion_deg": 143.9449119567871,
+    "compacidad": 1.7006960539661766,
+    "alargado": true
+  },
+  "iou": {
+    "M1": 0.990265271355561,
+    "M2": 0.9904743390357699
+  },
+  "tabla_iou": [
+    {
+      "Metodo": "Metodo 1",
+      "Interseccion": 20345,
+      "Union": 20545,
+      "Falsos positivos (px)": 65,
+      "Falsos negativos (px)": 135,
+      "IoU": 0.990265271355561
+    },
+    {
+      "Metodo": "Metodo 2",
+      "Interseccion": 20380,
+      "Union": 20576,
+      "Falsos positivos (px)": 96,
+      "Falsos negativos (px)": 100,
+      "IoU": 0.9904743390357699
+    }
+  ],
+  "seis_pruebas": [
+    {
+      "Muestra": "A",
+      "Factor": 0.8,
+      "Validos (n)": 48,
+      "Alargados (n)": 10,
+      "Cobertura (%)": 9.4225,
+      "Alargados (%)": 20.833333333333332,
+      "Revisar": "No"
+    },
+    {
+      "Muestra": "A",
+      "Factor": 1.0,
+      "Validos (n)": 48,
+      "Alargados (n)": 10,
+      "Cobertura (%)": 9.422125,
+      "Alargados (%)": 20.833333333333332,
+      "Revisar": "No"
+    },
+    {
+      "Muestra": "A",
+      "Factor": 1.2,
+      "Validos (n)": 48,
+      "Alargados (n)": 10,
+      "Cobertura (%)": 9.422625,
+      "Alargados (%)": 20.833333333333332,
+      "Revisar": "No"
+    },
+    {
+      "Muestra": "B",
+      "Factor": 0.8,
+      "Validos (n)": 48,
+      "Alargados (n)": 39,
+      "Cobertura (%)": 8.804125,
+      "Alargados (%)": 81.25,
+      "Revisar": "Si"
+    },
+    {
+      "Muestra": "B",
+      "Factor": 1.0,
+      "Validos (n)": 48,
+      "Alargados (n)": 39,
+      "Cobertura (%)": 8.803875,
+      "Alargados (%)": 81.25,
+      "Revisar": "Si"
+    },
+    {
+      "Muestra": "B",
+      "Factor": 1.2,
+      "Validos (n)": 48,
+      "Alargados (n)": 39,
+      "Cobertura (%)": 8.80075,
+      "Alargados (%)": 81.25,
+      "Revisar": "Si"
+    }
+  ],
+  "stats": [
+    {
+      "Descriptor": "area_contorno",
+      "Mediana A": 1470.5,
+      "RIC A (Q3-Q1)": 756.75,
+      "Mediana B": 1174.0,
+      "RIC B (Q3-Q1)": 1073.75
+    },
+    {
+      "Descriptor": "perimetro",
+      "Mediana A": 156.07463783025742,
+      "RIC A (Q3-Q1)": 52.75914445519447,
+      "Mediana B": 165.4385987520218,
+      "RIC B (Q3-Q1)": 82.25914445519447
+    },
+    {
+      "Descriptor": "circularidad",
+      "Mediana A": 0.8613772958577175,
+      "RIC A (Q3-Q1)": 0.11859082787041397,
+      "Mediana B": 0.5712144045605678,
+      "RIC B (Q3-Q1)": 0.11581949462516172
+    },
+    {
+      "Descriptor": "solidez",
+      "Mediana A": 0.9791150577740001,
+      "RIC A (Q3-Q1)": 0.03821360064114254,
+      "Mediana B": 0.9003755999959154,
+      "RIC B (Q3-Q1)": 0.019431306337421184
+    },
+    {
+      "Descriptor": "razon_ejes",
+      "Mediana A": 1.1859805961490253,
+      "RIC A (Q3-Q1)": 0.21770719943226946,
+      "Mediana B": 2.210065839763736,
+      "RIC B (Q3-Q1)": 0.8168185586837509
+    }
+  ],
+  "resumen": {
+    "A": {
+      "n": 48,
+      "alarg": 10,
+      "pct": 20.833333333333336,
+      "cob": 9.422125
+    },
+    "B": {
+      "n": 48,
+      "alarg": 39,
+      "pct": 81.25,
+      "cob": 8.803875
+    }
+  },
+  "registro": {
+    "A1": [
+      {
+        "Etapa": "Mascara inicial",
+        "Componentes": 125,
+        "Pixeles": 80261
+      },
+      {
+        "Etapa": "Despues de apertura",
+        "Componentes": 101,
+        "Pixeles": 79779
+      },
+      {
+        "Etapa": "Despues de cierre",
+        "Componentes": 97,
+        "Pixeles": 79828
+      },
+      {
+        "Etapa": "Despues de rellenar huecos",
+        "Componentes": 97,
+        "Pixeles": 79828
+      },
+      {
+        "Etapa": "Antes de filtrar",
+        "Componentes": 97,
+        "Pixeles": 79828
+      },
+      {
+        "Etapa": "Descartados por borde",
+        "Componentes": 6,
+        "Pixeles": 3300
+      },
+      {
+        "Etapa": "Descartados por area < 200",
+        "Componentes": 43,
+        "Pixeles": 1402
+      },
+      {
+        "Etapa": "Poros validos finales",
+        "Componentes": 48,
+        "Pixeles": 75126
+      }
+    ],
+    "A2": [
+      {
+        "Etapa": "Mascara inicial",
+        "Componentes": 174,
+        "Pixeles": 82263
+      },
+      {
+        "Etapa": "Despues de apertura",
+        "Componentes": 118,
+        "Pixeles": 81587
+      },
+      {
+        "Etapa": "Despues de cierre",
+        "Componentes": 116,
+        "Pixeles": 81666
+      },
+      {
+        "Etapa": "Despues de rellenar huecos",
+        "Componentes": 116,
+        "Pixeles": 81666
+      },
+      {
+        "Etapa": "Antes de filtrar",
+        "Componentes": 116,
+        "Pixeles": 81666
+      },
+      {
+        "Etapa": "Descartados por borde",
+        "Componentes": 6,
+        "Pixeles": 3210
+      },
+      {
+        "Etapa": "Descartados por area < 200",
+        "Componentes": 62,
+        "Pixeles": 3079
+      },
+      {
+        "Etapa": "Poros validos finales",
+        "Componentes": 48,
+        "Pixeles": 75377
+      }
+    ],
+    "B1": [
+      {
+        "Etapa": "Mascara inicial",
+        "Componentes": 191,
+        "Pixeles": 77248
+      },
+      {
+        "Etapa": "Despues de apertura",
+        "Componentes": 112,
+        "Pixeles": 75848
+      },
+      {
+        "Etapa": "Despues de cierre",
+        "Componentes": 106,
+        "Pixeles": 75958
+      },
+      {
+        "Etapa": "Despues de rellenar huecos",
+        "Componentes": 106,
+        "Pixeles": 75958
+      },
+      {
+        "Etapa": "Antes de filtrar",
+        "Componentes": 106,
+        "Pixeles": 75958
+      },
+      {
+        "Etapa": "Descartados por borde",
+        "Componentes": 8,
+        "Pixeles": 3338
+      },
+      {
+        "Etapa": "Descartados por area < 200",
+        "Componentes": 50,
+        "Pixeles": 1787
+      },
+      {
+        "Etapa": "Poros validos finales",
+        "Componentes": 48,
+        "Pixeles": 70833
+      }
+    ],
+    "B2": [
+      {
+        "Etapa": "Mascara inicial",
+        "Componentes": 223,
+        "Pixeles": 77718
+      },
+      {
+        "Etapa": "Despues de apertura",
+        "Componentes": 121,
+        "Pixeles": 76451
+      },
+      {
+        "Etapa": "Despues de cierre",
+        "Componentes": 118,
+        "Pixeles": 76575
+      },
+      {
+        "Etapa": "Despues de rellenar huecos",
+        "Componentes": 118,
+        "Pixeles": 76575
+      },
+      {
+        "Etapa": "Antes de filtrar",
+        "Componentes": 118,
+        "Pixeles": 76575
+      },
+      {
+        "Etapa": "Descartados por borde",
+        "Componentes": 7,
+        "Pixeles": 3210
+      },
+      {
+        "Etapa": "Descartados por area < 200",
+        "Componentes": 63,
+        "Pixeles": 2934
+      },
+      {
+        "Etapa": "Poros validos finales",
+        "Componentes": 48,
+        "Pixeles": 70431
+      }
+    ]
+  },
+  "n_validos_todos": {
+    "A1": 48,
+    "A2": 48,
+    "B1": 48,
+    "B2": 48
+  }
+}

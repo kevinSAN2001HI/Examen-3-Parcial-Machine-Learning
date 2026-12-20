@@ -1,0 +1,33 @@
+Etapa,Componentes,Pixeles,Muestra,Metodo
+Mascara inicial,125,80261,A,1
+Despues de apertura,101,79779,A,1
+Despues de cierre,97,79828,A,1
+Despues de rellenar huecos,97,79828,A,1
+Antes de filtrar,97,79828,A,1
+Descartados por borde,6,3300,A,1
+Descartados por area < 200,43,1402,A,1
+Poros validos finales,48,75126,A,1
+Mascara inicial,174,82263,A,2
+Despues de apertura,118,81587,A,2
+Despues de cierre,116,81666,A,2
+Despues de rellenar huecos,116,81666,A,2
+Antes de filtrar,116,81666,A,2
+Descartados por borde,6,3210,A,2
+Descartados por area < 200,62,3079,A,2
+Poros validos finales,48,75377,A,2
+Mascara inicial,191,77248,B,1
+Despues de apertura,112,75848,B,1
+Despues de cierre,106,75958,B,1
+Despues de rellenar huecos,106,75958,B,1
+Antes de filtrar,106,75958,B,1
+Descartados por borde,8,3338,B,1
+Descartados por area < 200,50,1787,B,1
+Poros validos finales,48,70833,B,1
+Mascara inicial,223,77718,B,2
+Despues de apertura,121,76451,B,2
+Despues de cierre,118,76575,B,2
+Despues de rellenar huecos,118,76575,B,2
+Antes de filtrar,118,76575,B,2
+Descartados por borde,7,3210,B,2
+Descartados por area < 200,63,2934,B,2
+Poros validos finales,48,70431,B,2

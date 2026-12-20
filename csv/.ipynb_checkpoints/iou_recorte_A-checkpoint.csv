@@ -1,0 +1,3 @@
+Metodo,Interseccion,Union,Falsos positivos (px),Falsos negativos (px),IoU
+Metodo 1,20345,20545,65,135,0.990265271355561
+Metodo 2,20380,20576,96,100,0.9904743390357699
